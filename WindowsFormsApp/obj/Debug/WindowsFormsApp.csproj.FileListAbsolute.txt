@@ -1,0 +1,280 @@
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe.config
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\WindowsFormsApp.pdb
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.xml
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.xml
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.xml
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.xml
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\cs\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\de\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\es\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\fr\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\it\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\ja\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\ko\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\pl\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\ru\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\tr\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.AssemblyReference.cache
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.Properties.Resources.resources
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.GenerateResource.cache
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CoreCompileInputs.cache
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsF.5F5EF213.Up2Date
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe
+T:\Граблевский М.В\razr\sem_2\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.pdb
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe.config
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\WindowsFormsApp.pdb
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.xml
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.xml
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.xml
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\cs\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\de\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\es\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\fr\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\it\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\ja\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\ko\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\pl\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\ru\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\tr\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.AssemblyReference.cache
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.Properties.Resources.resources
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.GenerateResource.cache
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CopyComplete
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe
+C:\Users\M\Downloads\WindowsFormsApp-NetFramework-EF6-MsTest\WindowsFormsApp\obj\Debug\WindowsFormsApp.pdb
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe.config
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\WindowsFormsApp.pdb
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\EntityFramework.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\MSTest.TestFramework.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\EntityFramework.xml
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\MSTest.TestFramework.xml
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.xml
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\cs\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\de\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\es\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\fr\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\it\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\ja\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\ko\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\pl\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\ru\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\tr\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.AssemblyReference.cache
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.SuggestedBindingRedirects.cache
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.Properties.Resources.resources
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.Forms.MainForm.resources
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.GenerateResource.cache
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CopyComplete
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.pdb
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.AuthForm.resources
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CalcForm.resources
+C:\Users\ip01\Desktop\WindowsFormsApp-NetFramework4_8-EF6\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CompareForm.resources
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe.config
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.pdb
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\EntityFramework.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\EntityFramework.xml
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.xml
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.xml
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\cs\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\de\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\es\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\fr\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\it\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\ja\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\ko\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\pl\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\ru\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\tr\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.AssemblyReference.cache
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.SuggestedBindingRedirects.cache
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.Properties.Resources.resources
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.AuthForm.resources
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CalcForm.resources
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CompareForm.resources
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.Forms.MainForm.resources
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.GenerateResource.cache
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CopyComplete
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.pdb
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.CustomUserControl.CompareItem.resources
+C:\Users\ip01\Desktop\Дубинин Родион Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.RegForm.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe.config
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.pdb
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework6.Npgsql.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Npgsql.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Buffers.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Memory.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Json.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.ValueTuple.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework6.Npgsql.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Npgsql.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Buffers.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Memory.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Json.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.ValueTuple.xml
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\cs\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\de\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\es\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\fr\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\it\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ja\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ko\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\pl\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ru\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\tr\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.AssemblyReference.cache
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.SuggestedBindingRedirects.cache
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe.config
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.CustomUserControl.CompareItem.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.Properties.Resources.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.AuthForm.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CalcForm.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CompareForm.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.Forms.MainForm.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.RegForm.resources
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.GenerateResource.cache
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CopyComplete
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe
+C:\Users\2078-23\Desktop\Курсач_Дубинин\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.pdb
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe.config
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.exe
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\WindowsFormsApp.pdb
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework6.Npgsql.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Npgsql.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Buffers.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Memory.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Json.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.ValueTuple.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\EntityFramework6.Npgsql.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\MSTest.TestFramework.Extensions.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\Npgsql.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Buffers.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Memory.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Text.Json.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\System.ValueTuple.xml
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\cs\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\de\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\es\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\fr\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\it\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ja\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ko\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\pl\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\ru\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\tr\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.AssemblyReference.cache
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.SuggestedBindingRedirects.cache
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe.config
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.CustomUserControl.CompareItem.resources
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.Properties.Resources.resources
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.AuthForm.resources
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CalcForm.resources
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.CompareForm.resources
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.Forms.MainForm.resources
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.UserForms.RegForm.resources
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.GenerateResource.cache
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.csproj.CoreCompileInputs.cache
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsF.5F5EF213.Up2Date
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.exe
+C:\Users\wryot\OneDrive\Desktop\Дубинин_Родион_Александрович\WindowsFormsApp\obj\Debug\WindowsFormsApp.pdb
